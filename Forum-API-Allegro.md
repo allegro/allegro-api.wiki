@@ -27,7 +27,7 @@ Jeżeli chcesz być na bieżąco z nowościami w ramach naszego publicznego API:
 
 * przejdź na stronę **[Newsletter](https://developer.allegro.pl/newsletter)** i kliknij w "Zapisz się", aby otrzymywać od nas automatyczne powiadomienia e-mail dotyczące zmian w API Allegro,
 * do naszego newslettera możesz zapisać się również na stronie **[Aktualności](https://developer.allegro.pl/news)**,
-* o nowościach informujemy także na GitHubie w zakładce **[Issues](https://github.com/allegro/allegro-api/issues)** - wątki tagujemy znacznikiem [NEWS]. 
+* o nowościach informujemy także na GitHubie w zakładce **[Issues](https://github.com/allegro/allegro-api/issues?q=is%3Aissue+label%3Anews+)** - wątki tagujemy znacznikiem [NEWS]. 
 ________
 
 # ![Allegro API](https://raw.githubusercontent.com/allegro/allegro-api/master/allegro-api-logo.png)
@@ -60,5 +60,5 @@ If you want to be up to date with new features in our public API:
 
 * go to the **[Newsletter](https://developer.allegro.pl/newsletter)** page and click the "Subscribe" button, to receive automatic e-mail notifications from us regarding changes to the Allegro API,
 * you can also subscribe to our newsletter on the **[News](https://developer.allegro.pl/news)** page,
-* we also inform about news in API in the **[Issues](https://github.com/allegro/allegro-api/issues)** tab on GitHub - threads are labeled with the [NEWS] tag.
+* we also inform about news in API in the **[Issues](https://github.com/allegro/allegro-api/issues?q=is%3Aissue+label%3Anews+)** tab on GitHub - threads are labeled with the [NEWS] tag.
 
